@@ -1,0 +1,100 @@
+hyperskill_project:
+  id: 514
+  ide_files: https://hyperskill.org/api/projects/514/additional-files/additional_files.json
+  is_template_based: false
+  use_ide: true
+  environment: unittest
+update_date: "Thu, 01 Jan 1970 00:00:00 UTC"
+stages:
+  - id: 3020
+    step: 52038
+    is_completed: true
+  - id: 3021
+    step: 52039
+    is_completed: true
+  - id: 3022
+    step: 52040
+    is_completed: true
+  - id: 3023
+    step: 52041
+    is_completed: true
+  - id: 3024
+    step: 52042
+    is_completed: true
+topics:
+  0:
+    - title: Introduction to LLMs
+      theory_id: 51833
+    - title: General limitations of LLMs
+      theory_id: 43801
+    - title: Introduction to prompt engineering
+      theory_id: 43279
+    - title: Introduction to the OpenAI API
+      theory_id: 53368
+    - title: Function calling with the OpenAI API
+      theory_id: 53369
+    - title: LangChain basics
+      theory_id: 53049
+    - title: Anatomy of a prompt
+      theory_id: 53286
+    - title: Crafting effective prompts
+      theory_id: 53300
+    - title: Zero-shot and few-shot prompting
+      theory_id: 45098
+    - title: World Wide Web
+      theory_id: 6633
+    - title: Introduction to machine learning
+      theory_id: 10403
+    - title: Introduction to neural networks
+      theory_id: 25701
+    - title: "How the web works: clients, servers, and browsers"
+      theory_id: 52811
+    - title: Libraries
+      theory_id: 8504
+    - title: Frameworks
+      theory_id: 6701
+    - title: JSON
+      theory_id: 6854
+    - title: Introduction to API
+      theory_id: 17007
+    - title: Working with environment variables and .env files
+      theory_id: 41735
+  1:
+    - title: Chain-of-thought prompting
+      theory_id: 44767
+    - title: Problem decomposition prompting
+      theory_id: 44657
+  2:
+    - title: Introduction to vector search
+      theory_id: 51979
+    - title: Introduction to retrieval-augmented generation
+      theory_id: 51908
+    - title: Query augmentation techniques
+      theory_id: 52324
+    - title: Text chunking techniques
+      theory_id: 52101
+    - title: Natural language processing
+      theory_id: 9157
+    - title: Introduction to NLTK
+      theory_id: 31188
+    - title: Overview of SpaCy
+      theory_id: 11197
+    - title: Tokenization
+      theory_id: 51949
+    - title: Tokenization implementation
+      theory_id: 10363
+    - title: Bag-of-words
+      theory_id: 23015
+    - title: The overview of text similarity metrics
+      theory_id: 22997
+    - title: Word embeddings
+      theory_id: 25209
+    - title: Contextualized embeddings
+      theory_id: 34137
+    - title: Introduction to Hugging Face
+      theory_id: 30070
+    - title: Hugging Face datasets
+      theory_id: 30092
+  4:
+    - title: Chain prompts
+      theory_id: 45096

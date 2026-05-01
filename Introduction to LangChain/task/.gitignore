@@ -1,0 +1,10 @@
+﻿.env
+**/.env
+.idea/
+VirtualEnvironment/
+.venv/
+venv/
+__pycache__/
+*.pyc
+chroma/
+chroma_db/
